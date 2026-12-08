@@ -1,0 +1,13 @@
+<view class="page">
+  <view class="grid">
+    <view class="card" wx:for="{{list}}" wx:key="id">
+      <view class="card-inner">
+        <image class="cover" src="{{item.image}}" mode="widthFix" data-src="{{item.image}}" bindtap="previewImage"></image>
+        <view class="info">
+          <view class="name">{{item.name}}</view>
+          <view class="point" wx:for="{{item.points}}" wx:for-item="point" wx:key="*this">{{point}}</view>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

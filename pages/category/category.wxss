@@ -1,0 +1,50 @@
+page {
+  background: #f5f5f5;
+}
+
+.page {
+  padding-bottom: 24rpx;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 12rpx;
+}
+
+.card {
+  width: 50%;
+  box-sizing: border-box;
+  padding: 12rpx;
+}
+
+.card-inner {
+  background: #ffffff;
+  border-radius: 16rpx;
+  overflow: hidden;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.05);
+}
+
+.cover {
+  width: 100%;
+  display: block;
+  background: #f3f3f3;
+}
+
+.info {
+  padding: 16rpx 18rpx 22rpx;
+}
+
+.name {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #222222;
+  line-height: 1.45;
+}
+
+.point {
+  margin-top: 6rpx;
+  font-size: 22rpx;
+  color: #888888;
+  line-height: 1.4;
+}
