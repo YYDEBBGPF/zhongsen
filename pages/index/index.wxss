@@ -213,8 +213,12 @@ page {
   padding-right: 20rpx;
 }
 
+.phone-item + .phone-item {
+  margin-top: 24rpx;
+}
+
 .phone {
-  font-size: 44rpx;
+  font-size: 36rpx;
   font-weight: 800;
   color: #122033;
   letter-spacing: 1rpx;
@@ -222,14 +226,16 @@ page {
 }
 
 .call-btn {
-  margin-top: 16rpx;
-  height: 76rpx;
-  line-height: 76rpx;
+  display: inline-block;
+  margin-top: 12rpx;
+  padding: 0 24rpx;
+  height: 56rpx;
+  line-height: 56rpx;
   text-align: center;
   background: #3c8cff;
   color: #ffffff;
-  border-radius: 12rpx;
-  font-size: 28rpx;
+  border-radius: 10rpx;
+  font-size: 24rpx;
   font-weight: 600;
 }
 

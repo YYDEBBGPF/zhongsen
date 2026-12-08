@@ -13,12 +13,13 @@ const certs = [
 Page({
   data: {
     cover,
-    certs
+    certs,
+    phones: ['13363185567', '15732827878']
   },
 
-  callPhone() {
+  callPhone(e) {
     wx.makePhoneCall({
-      phoneNumber: '13363185567'
+      phoneNumber: e.currentTarget.dataset.phone
     })
   },
 

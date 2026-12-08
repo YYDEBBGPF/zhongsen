@@ -65,8 +65,10 @@
     </view>
     <view class="contact-body">
       <view class="contact-left">
-        <view class="phone" bindtap="callPhone">13363185567</view>
-        <view class="call-btn" bindtap="callPhone">拨打电话</view>
+        <view class="phone-item" wx:for="{{phones}}" wx:key="*this">
+          <view class="phone" data-phone="{{item}}" bindtap="callPhone">{{item}}</view>
+          <view class="call-btn" data-phone="{{item}}" bindtap="callPhone">拨打电话</view>
+        </view>
       </view>
       <view class="contact-right">
         <image class="qr" src="/images/wechat-qr.png" mode="aspectFit" show-menu-by-longpress="{{true}}"></image>
